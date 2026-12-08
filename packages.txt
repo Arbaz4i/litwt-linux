@@ -1,0 +1,18 @@
+# Desktop
+xfce4
+xfce4-goodies
+lightdm
+lightdm-gtk-greeter
+
+# Themes, fonts, and useful desktop tools
+papirus-icon-theme
+fonts-ubuntu
+pavucontrol
+network-manager-gnome
+thunar-archive-plugin
+
+# General utilities
+curl
+git
+vim
+build-essential
